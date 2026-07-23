@@ -41,8 +41,8 @@ Research project on fake profile detection using Machine Learning and Computer V
 
 ## 📫 Connect with Me
 
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
-- 🌐 Portfolio: *(Add later)*
+- 💼 LinkedIn: 
+- 🌐 Portfolio: 
 
 ---
 
