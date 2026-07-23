@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Shreegouri 👋</h1>
+<h1 align="center">Hey, I'm Shreegouri J J</h1>
 
 <h3 align="center">
 Computer Science Engineering Student • AI • Machine Learning • Cybersecurity • Research
