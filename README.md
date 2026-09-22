@@ -37,12 +37,6 @@ Research project on fake profile detection using Machine Learning and Computer V
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
 
----
-
-## 📫 Connect with Me
-
-- 💼 LinkedIn: 
-- 🌐 Portfolio: 
 
 ---
 
